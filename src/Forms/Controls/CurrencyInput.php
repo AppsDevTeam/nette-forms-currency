@@ -86,7 +86,7 @@ class CurrencyInput extends TextInput
 
 	public function getFormat()
 	{
-		$options =  static::$formats[$this->getOption('language')] ?? static::$formats[static::$defaultLanguage];
+		$options =  static::$formats[$this->getOption('language') ?? static::$defaultLanguage] ?? static::$formats[static::$defaultLanguage];
 
 		if ($this->decimalPlaces) {
 			$options['decimalPlaces'] = $this->decimalPlaces;
